@@ -1,5 +1,13 @@
 // 曲情報はこのファイルだけを編集します。youtube / spotify / apple にURLを入れるとページに反映されます。
 const SONGS = [
+  { slug: "zenkai-icchi", title: "全会一致", jacket: "images/jackets/zenkai-icchi.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
+  { slug: "eien-no-junbichu", title: "永遠の準備中", jacket: "images/jackets/eien-no-junbichu.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
+  { slug: "peee", title: "ピー！", jacket: "images/jackets/peee.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
+  { slug: "jibun-de-kimeta", title: "自分で決めた！", jacket: "images/jackets/jibun-de-kimeta.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
+  { slug: "uke-uri", title: "UKE-URI", jacket: "images/jackets/uke-uri.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
+  { slug: "kodoku-no-manindensha", title: "孤独の満員電車", jacket: "images/jackets/kodoku-no-manindensha.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
+  { slug: "dejital-kaseki", title: "デジタル化石", jacket: "images/jackets/dejital-kaseki.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
+  { slug: "seiryo-shijo-syugi", title: "声量至上主義", jacket: "images/jackets/seiryo-shijo-syugi.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
   { slug: "sage", title: "Sage", jacket: "images/jackets/sage.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
   { slug: "anarogu", title: "穴ログ", jacket: "images/jackets/anarogu.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
   { slug: "sokusenryoku", title: "即戦力", jacket: "images/jackets/sokusenryoku.jpg", youtube: "", spotify: "", apple: "", description: "", lyrics: "" },
