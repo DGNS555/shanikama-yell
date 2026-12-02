@@ -1,4 +1,18 @@
 (function () {
+  const ul = document.getElementById("songGrid");
+  if (!ul) return;
+  SONGS.forEach((s) => {
+    const li = document.createElement("li"); li.className = "jacket";
+    const a = document.createElement("a"); a.href = "song.html?id=" + s.slug;
+    const art = document.createElement("div"); art.className = "art";
+    const img = document.createElement("img"); img.src = s.jacket; img.alt = s.title + " ジャケット"; img.loading = "lazy";
+    art.appendChild(img);
+    const h3 = document.createElement("h3"); h3.textContent = s.title;
+    a.append(art, h3); li.appendChild(a); ul.appendChild(li);
+  });
+})();
+
+(function () {
   const root = document.getElementById("song");
   if (!root) return;
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
