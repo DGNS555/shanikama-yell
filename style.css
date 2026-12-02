@@ -135,3 +135,10 @@ footer b{font-family:var(--font-display);color:var(--pink);font-weight:400}
 .btn.alt{background:var(--plum)}
 .back{text-align:center;margin-top:1.8rem;font-weight:700}
 @media(max-width:760px){.song-top{grid-template-columns:1fr}.song-nav{flex-direction:column}.song-nav .btn{text-align:center}}
+
+/* PC：トップを中央表示 */
+@media(min-width:761px){
+  .hero .wrap{text-align:center}
+  .hero .title{margin-inline:auto}
+  .hero .copy{max-width:36em;margin-inline:auto}
+}
